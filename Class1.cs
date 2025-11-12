@@ -16,6 +16,7 @@ namespace basicThreading
                 Thread.Sleep(1500);
             }
             Thread.CurrentThread.Interrupt();
+            //Check boss. Kita mo to?
         }
     }
 }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("basicThreading")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d967cbf700d7d2aaa365a75c7524535294260676")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8b16f9acd5258c7f3487238002367c6eaeffdf49")]
 [assembly: System.Reflection.AssemblyProductAttribute("basicThreading")]
 [assembly: System.Reflection.AssemblyTitleAttribute("basicThreading")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

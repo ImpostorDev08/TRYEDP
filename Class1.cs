@@ -17,6 +17,7 @@ namespace basicThreading
             }
             Thread.CurrentThread.Interrupt();
             //Check boss. Kita mo to?
+            //tite
         }
     }
 }
